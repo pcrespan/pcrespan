@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="230" viewBox="0 0 420 230" role="img" aria-label="GitHub stats for pcrespan">
+<title>GitHub stats for pcrespan</title>
+<style>
+text{font-family:'Didot', 'Bodoni 72', Georgia, 'Times New Roman', serif;}
+.t{font-family:'Didot', 'Bodoni 72', Georgia, 'Times New Roman', serif;font-size:13px;font-weight:700;letter-spacing:2.2px;fill:#d4af37}
+.l{font-size:13px;fill:#8a93a6}
+.v{font-size:13px;font-weight:700;fill:#f1e3b0}
+.p{font-size:12px;fill:#e8e4d8}
+.row{opacity:0;animation:in .6s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}}
+</style>
+<clipPath id="frame"><rect width="420" height="230" rx="4"/></clipPath>
+<rect x=".5" y=".5" width="419" height="229" rx="4" fill="#0b1220" stroke="#2b3652"/>
+<g clip-path="url(#frame)"></g>
+<line x1="20" y1="1.5" x2="400" y2="1.5" stroke="#d4af37" stroke-width="1.5"/>
+<text x="20" y="32" class="t">GITHUB STATS / PCRESPAN</text>
+<line x1="20" y1="42" x2="400" y2="42" stroke="#2b3652"/>
+<g class="row" style="animation-delay:0.00s"><rect x="20" y="63.0" width="8" height="8" fill="#d4af37"/><text x="38" y="72.0" class="l">Public repos</text><text x="400" y="72.0" class="v" text-anchor="end">16</text></g>
+<g class="row" style="animation-delay:0.12s"><rect x="20" y="85.66666666666667" width="8" height="8" fill="#b8c0cc"/><text x="38" y="94.66666666666667" class="l">Stars earned</text><text x="400" y="94.66666666666667" class="v" text-anchor="end">2</text></g>
+<g class="row" style="animation-delay:0.24s"><rect x="20" y="108.33333333333334" width="8" height="8" fill="#5b7db1"/><text x="38" y="117.33333333333334" class="l">Forks</text><text x="400" y="117.33333333333334" class="v" text-anchor="end">1</text></g>
+<g class="row" style="animation-delay:0.36s"><rect x="20" y="131.0" width="8" height="8" fill="#4a9b8e"/><text x="38" y="140.0" class="l">Followers</text><text x="400" y="140.0" class="v" text-anchor="end">11</text></g>
+<g class="row" style="animation-delay:0.48s"><rect x="20" y="153.66666666666669" width="8" height="8" fill="#a06a3b"/><text x="38" y="162.66666666666669" class="l">Commits (12 mo)</text><text x="400" y="162.66666666666669" class="v" text-anchor="end">203</text></g>
+<g class="row" style="animation-delay:0.60s"><rect x="20" y="176.33333333333334" width="8" height="8" fill="#8c3b4a"/><text x="38" y="185.33333333333334" class="l">Pull requests (12 mo)</text><text x="400" y="185.33333333333334" class="v" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:0.72s"><rect x="20" y="199.0" width="8" height="8" fill="#7d9a6f"/><text x="38" y="208.0" class="l">Issues (12 mo)</text><text x="400" y="208.0" class="v" text-anchor="end">0</text></g>
+</svg>

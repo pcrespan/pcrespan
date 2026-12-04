@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="48" viewBox="0 0 860 48" role="img" aria-label="Stats">
+<title>Stats</title>
+<defs></defs>
+<style>text{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;font-size:14px;font-weight:700}</style>
+<rect width="860" height="28" fill="#e6e9ee"/><rect x="0" y="0" width="34" height="28" fill="#000000"/><text x="17" y="19" text-anchor="middle" fill="#e6e9ee">3</text><text x="48" y="19" fill="#000000">STATS</text>
+</svg>

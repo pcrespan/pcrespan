@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="230" viewBox="0 0 860 230" role="img" aria-label="GitHub stats and top languages for pcrespan"><svg x="0" width="420" height="230" viewBox="0 0 420 230">
+<title>GitHub stats for pcrespan</title>
+<style>
+text{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;}
+.t{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;font-size:14px;font-weight:700;letter-spacing:0.5px;fill:#000000}
+.l{font-size:13px;fill:#8c929b}
+.v{font-size:13px;font-weight:700;fill:#ffffff}
+.p{font-size:12px;fill:#ffffff}
+.row{opacity:0;animation:in .6s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}}
+</style>
+<clipPath id="frame"><rect width="420" height="230" rx="0"/></clipPath>
+<rect x=".5" y=".5" width="419" height="229" rx="0" fill="#000000" stroke="#2a2d31"/>
+<g clip-path="url(#frame)"><rect width="420" height="42" fill="#e6e9ee"/></g>
+
+<text x="20" y="32" class="t">GITHUB STATS / PCRESPAN</text>
+<line x1="20" y1="42" x2="400" y2="42" stroke="#2a2d31"/>
+<g class="row" style="animation-delay:0.00s"><rect x="20" y="63.0" width="8" height="8" fill="#ffd400"/><text x="38" y="72.0" class="l">Public repos</text><text x="400" y="72.0" class="v" text-anchor="end">16</text></g>
+<g class="row" style="animation-delay:0.12s"><rect x="20" y="85.66666666666667" width="8" height="8" fill="#4af6c3"/><text x="38" y="94.66666666666667" class="l">Stars earned</text><text x="400" y="94.66666666666667" class="v" text-anchor="end">2</text></g>
+<g class="row" style="animation-delay:0.24s"><rect x="20" y="108.33333333333334" width="8" height="8" fill="#4aa8ff"/><text x="38" y="117.33333333333334" class="l">Forks</text><text x="400" y="117.33333333333334" class="v" text-anchor="end">1</text></g>
+<g class="row" style="animation-delay:0.36s"><rect x="20" y="131.0" width="8" height="8" fill="#ff433d"/><text x="38" y="140.0" class="l">Followers</text><text x="400" y="140.0" class="v" text-anchor="end">11</text></g>
+<g class="row" style="animation-delay:0.48s"><rect x="20" y="153.66666666666669" width="8" height="8" fill="#8fa3b8"/><text x="38" y="162.66666666666669" class="l">Commits (12 mo)</text><text x="400" y="162.66666666666669" class="v" text-anchor="end">203</text></g>
+<g class="row" style="animation-delay:0.60s"><rect x="20" y="176.33333333333334" width="8" height="8" fill="#e6e9ee"/><text x="38" y="185.33333333333334" class="l">Pull requests (12 mo)</text><text x="400" y="185.33333333333334" class="v" text-anchor="end">0</text></g>
+<g class="row" style="animation-delay:0.72s"><rect x="20" y="199.0" width="8" height="8" fill="#3b5bdb"/><text x="38" y="208.0" class="l">Issues (12 mo)</text><text x="400" y="208.0" class="v" text-anchor="end">0</text></g>
+</svg><svg x="440" width="420" height="230" viewBox="0 0 420 230">
+<title>Top languages for pcrespan</title>
+<style>
+text{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;}
+.t{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace;font-size:14px;font-weight:700;letter-spacing:0.5px;fill:#000000}
+.l{font-size:13px;fill:#8c929b}
+.v{font-size:13px;font-weight:700;fill:#ffffff}
+.p{font-size:12px;fill:#ffffff}
+.row{opacity:0;animation:in .6s ease-out forwards}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}}
+</style>
+<clipPath id="frame"><rect width="420" height="230" rx="0"/></clipPath>
+<rect x=".5" y=".5" width="419" height="229" rx="0" fill="#000000" stroke="#2a2d31"/>
+<g clip-path="url(#frame)"><rect width="420" height="42" fill="#e6e9ee"/></g>
+
+<text x="20" y="32" class="t">LANGUAGES</text>
+<clipPath id="bar"><rect x="20" y="48" width="380" height="10" rx="0"/></clipPath>
+<g clip-path="url(#bar)"><rect x="20" y="48" width="380" height="10" fill="#2a2d31"/>
+<rect x="20.0" y="48" width="175.4" height="10" fill="#ffd400"/>
+<rect x="195.4" y="48" width="122.1" height="10" fill="#4af6c3"/>
+<rect x="317.5" y="48" width="70.8" height="10" fill="#4aa8ff"/>
+<rect x="388.2" y="48" width="4.6" height="10" fill="#ff433d"/>
+<rect x="392.8" y="48" width="4.6" height="10" fill="#8fa3b8"/>
+<rect x="397.3" y="48" width="2.3" height="10" fill="#e6e9ee"/>
+<rect x="399.6" y="48" width="0.4" height="10" fill="#3b5bdb"/>
+</g>
+<g class="row" style="animation-delay:0.00s"><circle cx="24" cy="82" r="4" fill="#ffd400"/><text x="36" y="86" class="p">Python <tspan fill="#8c929b">46.1%</tspan></text></g>
+<g class="row" style="animation-delay:0.12s"><circle cx="224" cy="82" r="4" fill="#4af6c3"/><text x="236" y="86" class="p">Java <tspan fill="#8c929b">32.1%</tspan></text></g>
+<g class="row" style="animation-delay:0.24s"><circle cx="24" cy="106" r="4" fill="#4aa8ff"/><text x="36" y="110" class="p">TypeScript <tspan fill="#8c929b">18.6%</tspan></text></g>
+<g class="row" style="animation-delay:0.36s"><circle cx="224" cy="106" r="4" fill="#ff433d"/><text x="236" y="110" class="p">JavaScript <tspan fill="#8c929b">1.2%</tspan></text></g>
+<g class="row" style="animation-delay:0.48s"><circle cx="24" cy="130" r="4" fill="#8fa3b8"/><text x="36" y="134" class="p">CSS <tspan fill="#8c929b">1.2%</tspan></text></g>
+<g class="row" style="animation-delay:0.60s"><circle cx="224" cy="130" r="4" fill="#e6e9ee"/><text x="236" y="134" class="p">HTML <tspan fill="#8c929b">0.6%</tspan></text></g>
+<g class="row" style="animation-delay:0.72s"><circle cx="24" cy="154" r="4" fill="#3b5bdb"/><text x="36" y="158" class="p">Dockerfile <tspan fill="#8c929b">0.1%</tspan></text></g>
+</svg></svg>

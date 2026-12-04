@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="90" viewBox="0 0 860 90" role="img" aria-label="Stack: Python, PyTorch, Docker, Go, PostgreSQL, Redis, Linux, FastAPI">
+<title>Stack: Python, PyTorch, Docker, Go, PostgreSQL, Redis, Linux, FastAPI</title>
+<defs></defs>
+<style>text{font-family:SFMono-Regular, Menlo, Consolas, 'Liberation Mono', 'DejaVu Sans Mono', monospace}.n{font-size:13px;font-weight:700;fill:#ffffff}.i{font-size:10px;fill:#8c929b}.u{font-size:11px;fill:#4af6c3}</style>
+<rect x=".5" y=".5" width="859" height="89" fill="#000000" stroke="#e6e9ee" stroke-opacity=".6"/>
+<text class="i" x="53.8" y="26" text-anchor="middle">01</text><text class="n" x="53.8" y="50" text-anchor="middle">PYTHON</text><text class="u" x="53.8" y="72" text-anchor="middle">▲</text>
+<line x1="107.5" y1="12" x2="107.5" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="161.2" y="26" text-anchor="middle">02</text><text class="n" x="161.2" y="50" text-anchor="middle">PYTORCH</text><text class="u" x="161.2" y="72" text-anchor="middle">▲</text>
+<line x1="215.0" y1="12" x2="215.0" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="268.8" y="26" text-anchor="middle">03</text><text class="n" x="268.8" y="50" text-anchor="middle">DOCKER</text><text class="u" x="268.8" y="72" text-anchor="middle">▲</text>
+<line x1="322.5" y1="12" x2="322.5" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="376.2" y="26" text-anchor="middle">04</text><text class="n" x="376.2" y="50" text-anchor="middle">GO</text><text class="u" x="376.2" y="72" text-anchor="middle">▲</text>
+<line x1="430.0" y1="12" x2="430.0" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="483.8" y="26" text-anchor="middle">05</text><text class="n" x="483.8" y="50" text-anchor="middle">POSTGRESQL</text><text class="u" x="483.8" y="72" text-anchor="middle">▲</text>
+<line x1="537.5" y1="12" x2="537.5" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="591.2" y="26" text-anchor="middle">06</text><text class="n" x="591.2" y="50" text-anchor="middle">REDIS</text><text class="u" x="591.2" y="72" text-anchor="middle">▲</text>
+<line x1="645.0" y1="12" x2="645.0" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="698.8" y="26" text-anchor="middle">07</text><text class="n" x="698.8" y="50" text-anchor="middle">LINUX</text><text class="u" x="698.8" y="72" text-anchor="middle">▲</text>
+<line x1="752.5" y1="12" x2="752.5" y2="78" stroke="#e6e9ee" stroke-opacity=".3"/>
+<text class="i" x="806.2" y="26" text-anchor="middle">08</text><text class="n" x="806.2" y="50" text-anchor="middle">FASTAPI</text><text class="u" x="806.2" y="72" text-anchor="middle">▲</text>
+</svg>

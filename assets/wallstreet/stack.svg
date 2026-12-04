@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="84" viewBox="0 0 860 84" role="img" aria-label="Stack: Python, PyTorch, Docker, Go, PostgreSQL, Redis, Linux, FastAPI">
+<title>Stack: Python, PyTorch, Docker, Go, PostgreSQL, Redis, Linux, FastAPI</title>
+<defs></defs>
+<style>text{font-family:'Didot', 'Bodoni 72', Georgia, 'Times New Roman', serif}.n{font-size:14px;letter-spacing:.8px;fill:#e8e4d8}.i{font-size:10px;letter-spacing:2px;fill:#d4af37}</style>
+<rect x=".5" y=".5" width="859" height="83" rx="4" fill="#0b1220" stroke="#d4af37" stroke-opacity=".45"/>
+<line x1="20" y1="1.5" x2="840" y2="1.5" stroke="#d4af37" stroke-width="1.5"/>
+<text class="i" x="71.2" y="32" text-anchor="middle">01</text>
+<text class="n" x="71.2" y="58" text-anchor="middle">Python</text>
+<text class="i" x="173.8" y="32" text-anchor="middle">02</text>
+<text class="n" x="173.8" y="58" text-anchor="middle">PyTorch</text>
+<line x1="122.5" y1="22" x2="122.5" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="276.2" y="32" text-anchor="middle">03</text>
+<text class="n" x="276.2" y="58" text-anchor="middle">Docker</text>
+<line x1="225.0" y1="22" x2="225.0" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="378.8" y="32" text-anchor="middle">04</text>
+<text class="n" x="378.8" y="58" text-anchor="middle">Go</text>
+<line x1="327.5" y1="22" x2="327.5" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="481.2" y="32" text-anchor="middle">05</text>
+<text class="n" x="481.2" y="58" text-anchor="middle">PostgreSQL</text>
+<line x1="430.0" y1="22" x2="430.0" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="583.8" y="32" text-anchor="middle">06</text>
+<text class="n" x="583.8" y="58" text-anchor="middle">Redis</text>
+<line x1="532.5" y1="22" x2="532.5" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="686.2" y="32" text-anchor="middle">07</text>
+<text class="n" x="686.2" y="58" text-anchor="middle">Linux</text>
+<line x1="635.0" y1="22" x2="635.0" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+<text class="i" x="788.8" y="32" text-anchor="middle">08</text>
+<text class="n" x="788.8" y="58" text-anchor="middle">FastAPI</text>
+<line x1="737.5" y1="22" x2="737.5" y2="64" stroke="#d4af37" stroke-opacity=".22"/>
+</svg>
