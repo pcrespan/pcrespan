@@ -19,7 +19,7 @@ FACTS = [
     ("Role", ["Machine Learning Engineer"]),
     ("Company", ["Tractian"]),
     ("Education", ["UNESP · Information Systems"]),
-    ("Focus", ["Event-driven pipelines · ML systems", "LLMs · NLP · Computer Vision"]),
+    ("Focus", ["Event-driven pipelines · ML systems"]),
     ("Location", ["Bauru, Brasil"]),
 ]
 TAPE = ["Event-driven pipelines · Kafka · NATS", "Low latency · Fault tolerance",
