@@ -18,7 +18,7 @@
 
 I'm a Machine Learning Engineer at **Tractian**, with a degree in Information Systems from **São Paulo State University (UNESP)**. I combine solid software engineering experience with applied AI/ML work to build systems end-to-end.
 
-I work with **Python** and **Go** to build event-driven pipelines (**Kafka**, **NATS**) processing tens of millions of events per day, with a focus on low latency, fault tolerance and observability (**Grafana**, **Datadog**).
+I work with **Python** and **Go** to build event-driven pipelines processing tens of millions of events per day, with a focus on low latency, fault tolerance and observability.
 
 On the ML side, I have hands-on experience with LLMs (benchmarking and evaluation), NLP and Computer Vision, including a published paper (**CBMS**) on benchmarking LLMs in Brazilian Portuguese for the medical domain and a survey on deep learning for Sign Language (under review at ACM), plus **FAPESP**-funded research on text-to-Libras translation with a digital avatar.
 
