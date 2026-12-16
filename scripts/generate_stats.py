@@ -37,6 +37,11 @@ THEMES = {
         bars=["#ffd400", "#4af6c3", "#4aa8ff", "#ff433d", "#8fa3b8", "#e6e9ee", "#3b5bdb"],
         levels=["#141414", "#3a3d42", "#6b7078", "#a9afb8", "#e6e9ee"],
         font=FONT, tfont=FONT, radius=0, bar="#e6e9ee", upper=True, spacing=0.5, tsize=14),
+    "engineering": dict(
+        bg="#0e0f11", border="#3a3f47", fg="#ffffff", gray="#8c929b", title="#e6e9ee", val="#ffffff",
+        bars=["#ffd400", "#e6e9ee", "#8fa3b8", "#4af6c3", "#ff433d", "#6b7280", "#b8860b"],
+        levels=["#1a1c20", "#4a3f0a", "#85710a", "#c4a506", "#ffd400"],
+        font=FONT, tfont=FONT, radius=0, bar=None, upper=True, spacing=1.5, tsize=13),
 }
 T = THEMES[""]
 
